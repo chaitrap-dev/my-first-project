@@ -1,0 +1,14 @@
+include <iostream>
+using namespace std;
+int main()
+{
+int a,int b;
+cout<<"enter first number"<<endl;
+cin>>a;
+cout<<"enter second number"<<endl;
+cin>>b;
+int c=a+b
+cout<<"enter number for c"<<endl;
+cin>>c;
+return 0;
+}
